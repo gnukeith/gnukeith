@@ -4,7 +4,7 @@
 
 <img src="img/voice-log.svg" alt="Animated 2B voice log" width="820" />
 
-<img src="img/2b.gif" alt="YoRHa No. 2 Type B" width="820" />
+<img src="img/2b.gif" alt="YoRHa No. 2 Type B" width="794" />
 
 <img src="img/field-record.svg" alt="Classified YoRHa field records" width="820" />
 

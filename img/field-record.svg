@@ -1,48 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="315" viewBox="0 0 900 315" role="img" aria-labelledby="title desc">
   <title id="title">YoRHa field record</title>
   <desc id="desc">Classified field records for 2B, 9S, and A2.</desc>
 
-  <rect width="900" height="310" fill="#020408"/>
-  <path d="M14 14H886V296H14ZM32 50H868M32 171H868" fill="none" stroke="#FFFFFF" stroke-width="2"/>
-  <path d="M560 50V171M560 205V278" stroke="#FFFFFF" stroke-width="2"/>
+  <rect width="900" height="315" fill="#020408"/>
+
+  <g fill="none" stroke="#FFFFFF" stroke-width="2">
+    <rect x="15" y="15" width="870" height="285"/>
+    <path d="M15 51H885M15 185H885M39 51V300M567 51V185M567 185V300"/>
+  </g>
+  <rect x="33" y="27" width="12" height="12" fill="#FFFFFF"/>
+  <rect x="33" y="197" width="12" height="12" fill="#FFFFFF"/>
 
   <g fill="#FFFFFF" font-family="'Courier New', monospace">
-    <rect x="32" y="27" width="12" height="12"/>
-    <text x="56" y="38" font-size="14" font-weight="700" letter-spacing="2">YoRHa FIELD RECORD</text>
-    <text x="850" y="38" font-size="10" text-anchor="end" letter-spacing="2">CLASSIFIED // 02</text>
+    <text x="55" y="39" font-size="13" font-weight="700" letter-spacing="2">YoRHa FIELD RECORD</text>
+    <text x="867" y="39" font-size="10" text-anchor="end" letter-spacing="2">CLASSIFIED // 02</text>
 
     <g font-size="13">
-      <text x="42" y="76" font-weight="700">UNIT</text>
-      <text x="182" y="76">YoRHa No. 2 Type B</text>
-      <text x="42" y="97" font-weight="700">SUPPORT</text>
-      <text x="182" y="97">Pod 042</text>
-      <text x="42" y="118" font-weight="700">COMMAND</text>
-      <text x="182" y="118">The Bunker</text>
-      <text x="42" y="139" font-weight="700">DEPLOYMENT</text>
-      <text x="182" y="139">City Ruins</text>
-      <text x="42" y="160" font-weight="700">DIRECTIVE</text>
-      <text x="182" y="160">Destroy all machine lifeforms</text>
+      <text x="55" y="79" font-weight="700">UNIT</text>
+      <text x="195" y="79">YoRHa No. 2 Type B</text>
+      <text x="55" y="101" font-weight="700">SUPPORT</text>
+      <text x="195" y="101">Pod 042</text>
+      <text x="55" y="123" font-weight="700">COMMAND</text>
+      <text x="195" y="123">The Bunker</text>
+      <text x="55" y="145" font-weight="700">DEPLOYMENT</text>
+      <text x="195" y="145">City Ruins</text>
+      <text x="55" y="167" font-weight="700">DIRECTIVE</text>
+      <text x="195" y="167">Destroy all machine lifeforms</text>
     </g>
 
-    <text x="584" y="76" font-size="10" letter-spacing="2">BLACK BOX STATUS</text>
-    <text x="584" y="110" font-size="25" font-weight="700" letter-spacing="4">ONLINE</text>
-    <rect x="584" y="128" width="246" height="12"/>
-    <rect x="833" y="128" width="17" height="12"/>
+    <text x="583" y="79" font-size="10" letter-spacing="2">BLACK BOX STATUS</text>
+    <text x="583" y="116" font-size="24" font-weight="700" letter-spacing="4">ONLINE</text>
+    <rect x="583" y="134" width="268" height="12"/>
+    <rect x="855" y="134" width="12" height="12"/>
 
-    <rect x="32" y="188" width="12" height="12"/>
-    <text x="56" y="199" font-size="14" font-weight="700" letter-spacing="2">UNIT SIGNALS</text>
+    <text x="55" y="208" font-size="13" font-weight="700" letter-spacing="2">UNIT SIGNALS</text>
 
     <g font-size="13">
-      <text x="42" y="229">2B // BATTLE UNIT</text>
-      <text x="322" y="229">BLACK BOX: ONLINE</text>
-      <text x="42" y="251">9S // SCANNER UNIT</text>
-      <text x="322" y="251">SIGNAL: SEARCHING</text>
-      <text x="42" y="273">A2 // PROTOTYPE UNIT</text>
-      <text x="322" y="273">STATUS: DESERTER</text>
+      <text x="55" y="236">2B // BATTLE UNIT</text>
+      <text x="323" y="236">BLACK BOX: ONLINE</text>
+      <text x="55" y="258">9S // SCANNER UNIT</text>
+      <text x="323" y="258">SIGNAL: SEARCHING</text>
+      <text x="55" y="280">A2 // PROTOTYPE UNIT</text>
+      <text x="323" y="280">STATUS: DESERTER</text>
     </g>
 
-    <text x="584" y="226" font-size="10" font-weight="700" letter-spacing="2">COUNCIL OF HUMANITY</text>
-    <text x="584" y="251" font-size="12">Lunar server broadcast active.</text>
-    <text x="584" y="273" font-size="12">Humanity shall prevail.</text>
+    <text x="583" y="236" font-size="10" font-weight="700" letter-spacing="2">COUNCIL OF HUMANITY</text>
+    <text x="583" y="258" font-size="12">Lunar server broadcast active.</text>
+    <text x="583" y="280" font-size="12">Humanity shall prevail.</text>
   </g>
 </svg>
