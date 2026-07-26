@@ -8,7 +8,7 @@
 0 1 0   0 1 0   1 0 1   1 0 1   1 0 1
 </pre>
 
-<sub>Y o R H a // FOR THE GLORY OF MANKIND</sub>
+<sub>YoRHa // FOR THE GLORY OF MANKIND</sub>
 
 <br /><br />
 
@@ -22,28 +22,25 @@
 
 ---
 
-### `■ UNIT DOSSIER`
+### `■ YoRHa FIELD RECORD`
 
 ```text
-╭──────────────────────────────────────────────────────────────╮
-│  DESIGNATION     gnukeith                                    │
-│  UNIT CLASS      developer                                   │
-│  STATUS          active                                      │
-│  CURRENT ORDER   create · learn · iterate                    │
-│  BLACK BOX       synchronized                                │
-╰──────────────────────────────────────────────────────────────╯
+UNIT            YoRHa No. 2 Type B
+SUPPORT         Pod 042
+COMMAND         The Bunker
+DEPLOYMENT      City Ruins
+DIRECTIVE       Destroy all machine lifeforms
 ```
 
-### `■ MISSION ARCHIVE`
-
-`01 //` [OPERATOR PROFILE](https://github.com/gnukeith)  
-`02 //` [REPOSITORY RECORDS](https://github.com/gnukeith?tab=repositories)  
-`03 //` [STARRED INTEL](https://github.com/gnukeith?tab=stars)
+### `■ UNIT SIGNALS`
 
 ```text
-REPORT NO. 02
-Data is only meaningful when connected.
-Every repository is a record of the process.
+2B // BATTLE UNIT        BLACK BOX: ONLINE
+9S // SCANNER UNIT       SIGNAL: SEARCHING
+A2 // PROTOTYPE UNIT     STATUS: DESERTER
+
+COUNCIL OF HUMANITY
+Broadcasting from the lunar server.
 ```
 
 <div align="center">
