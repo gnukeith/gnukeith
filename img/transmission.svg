@@ -2,9 +2,6 @@
   <title id="title">Pod 042 transmission</title>
   <desc id="desc">An animated terminal transmission from Pod 042.</desc>
   <defs>
-    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
-      <path d="M16 0H0V16" fill="none" stroke="#FFFFFF" stroke-opacity=".08"/>
-    </pattern>
     <clipPath id="message-one">
       <rect x="214" y="45" width="0" height="18">
         <animate attributeName="width" dur="11s" repeatCount="indefinite"
@@ -26,7 +23,6 @@
   </defs>
 
   <rect width="900" height="158" fill="#020408"/>
-  <rect width="900" height="158" fill="url(#grid)"/>
   <path d="M18 18H882V140H18ZM194 18V140" fill="none" stroke="#FFFFFF"/>
   <path d="M34 43H178M34 116H178" stroke="#FFFFFF"/>
   <rect x="34" y="52" width="10" height="47" fill="#FFFFFF"/>
@@ -44,7 +40,7 @@
   </g>
 
   <circle cx="166" cy="87" r="5" fill="#FFFFFF">
-    <animate attributeName="opacity" dur="1.2s" values="0;1;0" repeatCount="indefinite"/>
+    <animate attributeName="opacity" dur="1.2s" values="0;1;0" calcMode="discrete" repeatCount="indefinite"/>
   </circle>
   <rect x="214" y="128" width="630" height="2" fill="#FFFFFF"/>
   <rect x="214" y="128" width="90" height="2" fill="#020408">
