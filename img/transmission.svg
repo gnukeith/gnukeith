@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="158" viewBox="0 0 900 158" role="img" aria-labelledby="title desc">
+  <title id="title">Pod 042 transmission</title>
+  <desc id="desc">An animated terminal transmission from Pod 042.</desc>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" fill="none" stroke="#d8d3c4" stroke-opacity=".06"/>
+    </pattern>
+    <clipPath id="message-one">
+      <rect x="214" y="45" width="0" height="18">
+        <animate attributeName="width" dur="11s" repeatCount="indefinite"
+          values="0;0;560;560;560;0" keyTimes="0;.08;.30;.86;.94;1"/>
+      </rect>
+    </clipPath>
+    <clipPath id="message-two">
+      <rect x="214" y="76" width="0" height="18">
+        <animate attributeName="width" dur="11s" repeatCount="indefinite"
+          values="0;0;0;560;560;0" keyTimes="0;.30;.34;.58;.94;1"/>
+      </rect>
+    </clipPath>
+    <clipPath id="message-three">
+      <rect x="214" y="107" width="0" height="18">
+        <animate attributeName="width" dur="11s" repeatCount="indefinite"
+          values="0;0;0;0;560;0" keyTimes="0;.58;.62;.66;.86;1"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect width="900" height="158" fill="#282820"/>
+  <rect width="900" height="158" fill="url(#grid)"/>
+  <path d="M18 18H882V140H18ZM194 18V140" fill="none" stroke="#d8d3c4" stroke-opacity=".65"/>
+  <path d="M34 43H178M34 116H178" stroke="#d8d3c4" stroke-opacity=".35"/>
+  <rect x="34" y="52" width="10" height="47" fill="#d8d3c4"/>
+  <rect x="50" y="52" width="4" height="47" fill="#d8d3c4" opacity=".55"/>
+
+  <g fill="#d8d3c4" font-family="'Courier New', monospace">
+    <text x="34" y="34" font-size="10" letter-spacing="2">POD 042</text>
+    <text x="66" y="72" font-size="14" font-weight="700">COMMS</text>
+    <text x="66" y="91" font-size="10" letter-spacing="2">ONLINE</text>
+
+    <text x="214" y="35" font-size="9" letter-spacing="2" opacity=".7">ENCRYPTED TRANSMISSION // CHANNEL 02</text>
+    <text x="214" y="59" font-size="14" clip-path="url(#message-one)">REPORT: All systems nominal.</text>
+    <text x="214" y="90" font-size="14" clip-path="url(#message-two)">PROPOSAL: Continue development.</text>
+    <text x="214" y="121" font-size="14" font-weight="700" letter-spacing="2" clip-path="url(#message-three)">GLORY TO MANKIND.</text>
+  </g>
+
+  <circle cx="166" cy="87" r="5" fill="#d8d3c4">
+    <animate attributeName="opacity" dur="1.2s" values=".15;1;.15" repeatCount="indefinite"/>
+  </circle>
+  <rect x="214" y="128" width="630" height="2" fill="#d8d3c4" opacity=".15"/>
+  <rect x="214" y="128" width="90" height="2" fill="#d8d3c4">
+    <animate attributeName="x" dur="2.8s" values="214;754;214" repeatCount="indefinite"/>
+  </rect>
+</svg>
