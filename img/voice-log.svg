@@ -1,39 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="118" viewBox="0 0 900 118" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="148" viewBox="0 0 900 148" role="img" aria-labelledby="title desc">
   <title id="title">2B voice log</title>
   <desc id="desc">An animated YoRHa terminal displaying a quote from 2B.</desc>
   <defs>
     <clipPath id="line-one">
-      <rect x="58" y="42" width="0" height="22">
+      <rect x="66" y="62" width="0" height="22">
         <animate attributeName="width" dur="12s" repeatCount="indefinite"
           values="0;369;369;369;369;0;0" keyTimes="0;.27;.58;.72;.84;.94;1"/>
       </rect>
     </clipPath>
     <clipPath id="line-two">
-      <rect x="58" y="69" width="0" height="22">
+      <rect x="66" y="92" width="0" height="22">
         <animate attributeName="width" dur="12s" repeatCount="indefinite"
           values="0;0;630;630;0;0;0" keyTimes="0;.27;.58;.72;.84;.94;1"/>
       </rect>
     </clipPath>
   </defs>
 
-  <rect width="900" height="118" fill="#020408"/>
-  <rect x="7" y="7" width="886" height="104" fill="none" stroke="#FFFFFF" stroke-width="2"/>
-  <path d="M15 33H885M42 15V103" stroke="#FFFFFF"/>
-  <rect x="20" y="20" width="15" height="8" fill="#FFFFFF"/>
+  <rect width="900" height="148" fill="#020408"/>
+  <rect x="14" y="14" width="872" height="120" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M32 50H868M50 14V134" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="32" y="27" width="12" height="12" fill="#FFFFFF"/>
 
   <g fill="#FFFFFF" font-family="'Courier New', monospace">
-    <text x="57" y="29" font-size="11" font-weight="700" letter-spacing="2">VOICE RECORD // UNIT 2B</text>
-    <text x="58" y="60" font-size="15" clip-path="url(#line-one)">Everything that lives is designed to end.</text>
-    <text x="58" y="87" font-size="15" clip-path="url(#line-two)">We are perpetually trapped in a never-ending spiral of life and death.</text>
-    <text x="849" y="98" font-size="9" letter-spacing="1">REC 02</text>
+    <text x="66" y="38" font-size="12" font-weight="700" letter-spacing="2">VOICE RECORD // UNIT 2B</text>
+    <text x="868" y="38" font-size="10" text-anchor="end" letter-spacing="2">REC 02</text>
+    <text x="66" y="80" font-size="15" clip-path="url(#line-one)">Everything that lives is designed to end.</text>
+    <text x="66" y="110" font-size="15" clip-path="url(#line-two)">We are perpetually trapped in a never-ending spiral of life and death.</text>
   </g>
 
-  <rect x="58" y="48" width="8" height="15" fill="#FFFFFF">
+  <rect x="66" y="68" width="8" height="15" fill="#FFFFFF">
     <animate attributeName="opacity" dur=".8s" values="1;0;1" calcMode="discrete" repeatCount="indefinite"/>
     <animate attributeName="x" dur="12s" repeatCount="indefinite" calcMode="linear"
-      values="58;427;58;688;688;58;427;58;58"
+      values="66;435;66;696;696;66;435;66;66"
       keyTimes="0;.27;.271;.58;.72;.84;.841;.94;1"/>
     <animate attributeName="y" dur="12s" repeatCount="indefinite" calcMode="discrete"
-      values="48;75;48;48" keyTimes="0;.271;.841;1"/>
+      values="68;98;68;68" keyTimes="0;.271;.841;1"/>
   </rect>
 </svg>

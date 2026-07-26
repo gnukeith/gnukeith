@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="519" viewBox="0 0 900 519" role="img" aria-labelledby="title desc">
+  <title id="title">YoRHa No. 2 Type B</title>
+  <desc id="desc">Portrait of YoRHa unit 2B.</desc>
+
+  <rect width="900" height="519" fill="#020408"/>
+  <image x="16" y="16" width="868" height="487" href="2b.gif" xlink:href="2b.gif" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="14" y="14" width="872" height="491" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+</svg>
