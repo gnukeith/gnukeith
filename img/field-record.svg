@@ -9,7 +9,6 @@
     <path d="M15 51H885M15 185H885M39 51V300M567 51V185M567 185V300"/>
   </g>
   <rect x="33" y="27" width="12" height="12" fill="#FFFFFF"/>
-  <rect x="33" y="197" width="12" height="12" fill="#FFFFFF"/>
 
   <g fill="#FFFFFF" font-family="'Courier New', monospace">
     <text x="55" y="39" font-size="13" font-weight="700" letter-spacing="2">YoRHa FIELD RECORD</text>
@@ -44,8 +43,8 @@
       <text x="323" y="280">STATUS: DESERTER</text>
     </g>
 
-    <text x="583" y="236" font-size="10" font-weight="700" letter-spacing="2">COUNCIL OF HUMANITY</text>
-    <text x="583" y="258" font-size="12">Lunar server broadcast active.</text>
-    <text x="583" y="280" font-size="12">Humanity shall prevail.</text>
+    <text x="583" y="236" font-size="12" font-weight="700" letter-spacing="1">COUNCIL OF HUMANITY</text>
+    <text x="583" y="258" font-size="13">Lunar server broadcast active.</text>
+    <text x="583" y="280" font-size="13">Humanity shall prevail.</text>
   </g>
 </svg>
